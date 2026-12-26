@@ -4,6 +4,10 @@ A handmade crochet shop with a product customiser. Checkout turns the bag into a
 
 ![Home page](docs/images/home.jpg)
 
+| Catalogue | Customiser |
+|---|---|
+| ![Products with search and filters](docs/images/shop.jpg) | ![Choosing yarn colours and a clasp](docs/images/customiser.jpg) |
+
 ## Features
 
 - **Catalogue:** keychains, gajras and corsages, laptop sleeves and gift bundles, with search and filters
@@ -16,7 +20,7 @@ A handmade crochet shop with a product customiser. Checkout turns the bag into a
 
 HTML, Tailwind CSS and JavaScript in one page, without a build step
 
-## Run it
+## Getting started
 
 ```bash
 git clone https://github.com/Saba1512006/floribelleknots.git
@@ -38,8 +42,3 @@ Then open http://localhost:8000. Any static host can serve the folder as it is.
 ## License
 
 [MIT](LICENSE)
-
-## More
-
-The project with pictures: [sabasolves.com/projects/floribelle-knots](https://sabasolves.com/projects/floribelle-knots/)  
-Other work and contact: [sabasolves.com](https://sabasolves.com)
